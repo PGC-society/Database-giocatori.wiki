@@ -12,3 +12,13 @@ Il Database verrà gestito dal cliente che potrà aggiungere/rimuovere i giocato
 -Ricerca tramite attributi:Nome, Cognome, Età, Squadra di appartenenza, Ruolo.
 
 2. Semplice da utilizzare.
+
+# Stakeholders
+
+Project managers: Sebastian Curuliuc, Jacopo Guidetti, Paolo Pedone.
+
+Azienda: PGC-Society.
+
+Programmatori: Sebastian Curuliuc, Jacopo Guidetti, Paolo Pedone.
+
+Finanzieri: Cliente.
