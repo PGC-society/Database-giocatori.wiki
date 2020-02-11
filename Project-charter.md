@@ -22,3 +22,18 @@ Azienda: PGC-Society.
 Programmatori: Sebastian Curuliuc, Jacopo Guidetti, Paolo Pedone.
 
 Finanzieri: Cliente.
+
+# Ambito di Progetto
+
+# Analisi dei rischi
+
+1. Possibili contrattempi che possono estendere il periodo di lavoro accordato col cliente.
+
+# Piano logico temporale
+
+# Costi
+
+Database: 400€
+Manutenzione: 200€
+
+# Milestones
